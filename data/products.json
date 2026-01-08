@@ -1,0 +1,183 @@
+[
+  {
+    "id": "royal-indigo-kashmir",
+    "name": "Royal Indigo",
+    "slug": "royal-indigo-kashmir",
+    "origin": "Kashmir, India",
+    "region": "Kashmir",
+    "weave": "Hand-knotted",
+    "weaveType": "hand-knotted",
+    "materials": "Pure silk, natural indigo dye",
+    "material": "silk",
+    "knotDensity": "400 knots/sq inch",
+    "size": "8' x 10'",
+    "sizes": [
+      { "size": "6' x 9'", "price": 1800000 },
+      { "size": "8' x 10'", "price": 2500000 },
+      { "size": "10' x 12'", "price": 3500000 },
+      { "size": "12' x 15'", "price": 5000000 }
+    ],
+    "startingPrice": 1800000,
+    "weavingTime": "8-12 months",
+    "image": "https://images.unsplash.com/photo-1586075010923-2dd4570b338b?q=80&w=2070",
+    "images": [
+      "https://images.unsplash.com/photo-1586075010923-2dd4570b338b?q=80&w=2070",
+      "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?q=80&w=2070"
+    ],
+    "description": "A masterpiece of Kashmiri craftsmanship, this carpet features intricate Persian-inspired motifs rendered in the deepest indigo. Each knot is tied by hand, creating a surface of extraordinary density and texture.",
+    "story": "In the quiet ateliers of Srinagar, master weavers have preserved the art of indigo dyeing for over four centuries. This carpet represents months of patient work, with each motif carefully planned and executed according to traditional talim patterns.",
+    "artisan": "Master Weaver Family, Srinagar",
+    "careInstructions": "Professional cleaning recommended. Avoid direct sunlight. Rotate periodically to ensure even wear."
+  },
+  {
+    "id": "emerald-garden-jaipur",
+    "name": "Emerald Garden",
+    "slug": "emerald-garden-jaipur",
+    "origin": "Jaipur, Rajasthan",
+    "region": "Jaipur",
+    "weave": "Hand-knotted",
+    "weaveType": "hand-knotted",
+    "materials": "Wool, silk blend, vegetable dyes",
+    "material": "wool",
+    "knotDensity": "350 knots/sq inch",
+    "size": "9' x 12'",
+    "sizes": [
+      { "size": "6' x 9'", "price": 1200000 },
+      { "size": "9' x 12'", "price": 2000000 },
+      { "size": "10' x 14'", "price": 2800000 },
+      { "size": "12' x 18'", "price": 4500000 }
+    ],
+    "startingPrice": 1200000,
+    "weavingTime": "6-10 months",
+    "image": "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?q=80&w=2070",
+    "images": [
+      "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?q=80&w=2070",
+      "https://images.unsplash.com/photo-1586075010923-2dd4570b338b?q=80&w=2070"
+    ],
+    "description": "Inspired by the Mughal gardens of Rajasthan, this carpet brings the lushness of emerald tones to your space. The wool-silk blend creates a subtle sheen that shifts with the light.",
+    "story": "The design draws from the charbagh (four-part garden) tradition, with flowing patterns that evoke water channels and flowering borders. Woven in Jaipur's historic workshops, this piece honors centuries of royal patronage.",
+    "artisan": "Heritage Workshop, Jaipur",
+    "careInstructions": "Regular vacuuming with low suction. Spot clean with mild detergent. Professional deep cleaning every 2-3 years."
+  },
+  {
+    "id": "sandalwood-dreams-agra",
+    "name": "Sandalwood Dreams",
+    "slug": "sandalwood-dreams-agra",
+    "origin": "Agra, Uttar Pradesh",
+    "region": "Agra",
+    "weave": "Hand-knotted",
+    "weaveType": "hand-knotted",
+    "materials": "Pure wool, madder root, turmeric",
+    "material": "wool",
+    "knotDensity": "300 knots/sq inch",
+    "size": "8' x 11'",
+    "sizes": [
+      { "size": "6' x 9'", "price": 900000 },
+      { "size": "8' x 11'", "price": 1500000 },
+      { "size": "10' x 13'", "price": 2200000 },
+      { "size": "12' x 16'", "price": 3800000 }
+    ],
+    "startingPrice": 900000,
+    "weavingTime": "5-8 months",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2070",
+    "images": [
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2070",
+      "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?q=80&w=2070"
+    ],
+    "description": "Warm, earthy tones reminiscent of sandalwood and spice. This carpet brings the warmth of Indian tradition into contemporary spaces, with natural dyes that age beautifully over time.",
+    "story": "Agra's weaving tradition dates to the Mughal era, when artisans created carpets for the imperial courts. This piece uses traditional madder root and turmeric dyes, creating colors that deepen and mellow with age.",
+    "artisan": "Traditional Weavers Guild, Agra",
+    "careInstructions": "Gentle vacuuming. Avoid moisture. Natural dyes may fade slightly over decades—this is part of the carpet's character."
+  },
+  {
+    "id": "pashmina-silk-kashmir",
+    "name": "Pashmina Silk",
+    "slug": "pashmina-silk-kashmir",
+    "origin": "Kashmir, India",
+    "region": "Kashmir",
+    "weave": "Hand-knotted",
+    "weaveType": "hand-knotted",
+    "materials": "Pashmina wool, pure silk",
+    "material": "pashmina",
+    "knotDensity": "500 knots/sq inch",
+    "size": "7' x 10'",
+    "sizes": [
+      { "size": "6' x 9'", "price": 3500000 },
+      { "size": "7' x 10'", "price": 4500000 },
+      { "size": "9' x 12'", "price": 6500000 },
+      { "size": "12' x 15'", "price": 9500000 }
+    ],
+    "startingPrice": 3500000,
+    "weavingTime": "12-18 months",
+    "image": "https://images.unsplash.com/photo-1586075010923-2dd4570b338b?q=80&w=2070",
+    "images": [
+      "https://images.unsplash.com/photo-1586075010923-2dd4570b338b?q=80&w=2070",
+      "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?q=80&w=2070"
+    ],
+    "description": "The pinnacle of luxury weaving. This carpet combines the finest pashmina wool with pure silk, creating a surface of extraordinary softness and detail. With 500 knots per square inch, it represents the highest level of craftsmanship.",
+    "story": "Pashmina carpets are among the rarest and most precious in the world. This piece requires the finest materials and the most skilled hands, taking over a year to complete. Each square inch contains hundreds of individually tied knots.",
+    "artisan": "Master Artisan Family, Srinagar",
+    "careInstructions": "Extremely delicate. Professional cleaning only. Store in climate-controlled environment. Handle with care."
+  },
+  {
+    "id": "maharaja-palace-jaipur",
+    "name": "Maharaja Palace",
+    "slug": "maharaja-palace-jaipur",
+    "origin": "Jaipur, Rajasthan",
+    "region": "Jaipur",
+    "weave": "Hand-tufted",
+    "weaveType": "hand-tufted",
+    "materials": "Wool, vegetable dyes",
+    "material": "wool",
+    "knotDensity": "N/A",
+    "size": "10' x 13'",
+    "sizes": [
+      { "size": "8' x 10'", "price": 800000 },
+      { "size": "10' x 13'", "price": 1300000 },
+      { "size": "12' x 15'", "price": 2000000 },
+      { "size": "14' x 18'", "price": 3200000 }
+    ],
+    "startingPrice": 800000,
+    "weavingTime": "4-6 months",
+    "image": "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?q=80&w=2070",
+    "images": [
+      "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?q=80&w=2070",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2070"
+    ],
+    "description": "Inspired by the grandeur of Rajasthan's royal palaces, this hand-tufted carpet features bold geometric patterns and rich, saturated colors. A statement piece for grand spaces.",
+    "story": "The design draws from the architectural motifs found in Jaipur's historic palaces. Hand-tufted using traditional techniques, this carpet offers the beauty of handcrafted work with a slightly faster production time.",
+    "artisan": "Royal Workshop, Jaipur",
+    "careInstructions": "Regular vacuuming. Professional cleaning recommended annually. Suitable for high-traffic areas."
+  },
+  {
+    "id": "lotus-pond-agra",
+    "name": "Lotus Pond",
+    "slug": "lotus-pond-agra",
+    "origin": "Agra, Uttar Pradesh",
+    "region": "Agra",
+    "weave": "Hand-knotted",
+    "weaveType": "hand-knotted",
+    "materials": "Silk, wool blend",
+    "material": "silk",
+    "knotDensity": "380 knots/sq inch",
+    "size": "9' x 12'",
+    "sizes": [
+      { "size": "6' x 9'", "price": 1500000 },
+      { "size": "9' x 12'", "price": 2400000 },
+      { "size": "11' x 14'", "price": 3300000 },
+      { "size": "13' x 17'", "price": 4800000 }
+    ],
+    "startingPrice": 1500000,
+    "weavingTime": "7-11 months",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2070",
+    "images": [
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2070",
+      "https://images.unsplash.com/photo-1586075010923-2dd4570b338b?q=80&w=2070"
+    ],
+    "description": "A serene design featuring lotus motifs floating on a field of soft blues and greens. The silk-wool blend creates subtle texture variations that catch the light beautifully.",
+    "story": "The lotus holds deep significance in Indian art and spirituality. This carpet translates that symbolism into textile form, with each flower carefully rendered to create a sense of tranquility and grace.",
+    "artisan": "Heritage Weavers, Agra",
+    "careInstructions": "Gentle care required. Avoid direct sunlight. Professional cleaning recommended every 2-3 years."
+  }
+]
+
